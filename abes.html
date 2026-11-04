@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>ABES Engineering College</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Top bar */
+        .topbar {
+            background-color: #142b50;
+            color: white;
+            text-align: right;
+            padding: 10px 25px;
+            font-size: 13px;
+        }
+
+        /* College heading */
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            padding: 18px;
+        }
+
+        header img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+        }
+
+        header h1 {
+            color: #153d75;
+            font-size: 26px;
+            margin: 0;
+        }
+
+        header p {
+            text-align: center;
+            margin-bottom: 0;
+        }
+
+        /* Navigation menu */
+        nav {
+            background-color: #153d75;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 16px 20px;
+        }
+
+        nav a:hover {
+            background-color: #e9a820;
+            color: black;
+        }
+
+        /* Main banner */
+        .banner {
+            min-height: 500px;
+
+            background-image: url("2.jpg");
+                linear-gradient(
+                    rgba(0, 20, 50, 0.35),
+                    rgba(0, 20, 50, 0.35)
+                ),
+                url("campus.jpg");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+            color: white;
+            padding: 25px;
+        }
+
+        .banner h2 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .banner p {
+            font-size: 20px;
+        }
+
+        .banner a {
+            background-color: #e9a820;
+            color: #142b50;
+            text-decoration: none;
+            padding: 13px 24px;
+            margin-top: 15px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        /* Mobile responsive design */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            header h1 {
+                font-size: 21px;
+            }
+
+            nav a {
+                padding: 12px;
+            }
+
+            .banner {
+                min-height: 350px;
+            }
+
+            .banner h2 {
+                font-size: 28px;
+            }
+
+            .banner p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="home">
+        <img src="ABESEngineer.jpeg" alt="College Logo">
+
+        <div>
+            <h1>ABES ENGINEERING COLLEGE</h1>
+            <p>Ghaziabad, Uttar Pradesh</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#courses">Academics</a>
+        <a href="#placements">Placements</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="banner">
+        <h2>WELCOME TO ABES</h2>
+
+        <p>
+            Learn, Innovate and Build Your Future
+        </p>
+    </section>
+
+</body>
+</html>
