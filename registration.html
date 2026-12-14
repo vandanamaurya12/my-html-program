@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form</title>
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        form {
+            background-color: white;
+            width: 400px;
+            margin: auto;
+            padding: 20px;
+            border: 2px solid blue;
+        }
+        fieldset {
+            border: 1px solid blue;
+        }
+
+        legend {
+            color: blue;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            margin: 5px;
+            padding: 5px;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            background-color: blue;
+            color: white;
+            padding: 8px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <form>
+
+        <h1>Student Registration Form</h1>
+
+        <fieldset>
+
+            <legend>Personal Details</legend>
+
+            <br>
+
+            <label>Full Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <br><br>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <br><br>
+
+            <label>Password:</label>
+            <input type="password" placeholder="Enter your password" required>
+
+            <br><br>
+
+            <label>Mobile no:</label>
+            <input type="tel" placeholder="Enter your mobile number" required>
+
+            <br><br>
+
+            <label>D.O.B:</label>
+            <input type="date" required>
+
+            <br><br>
+
+            <label>Gender:</label>
+
+            <input type="radio" name="gender">
+            <label>Male</label>
+
+            <input type="radio" name="gender">
+            <label>Female</label>
+
+            <input type="radio" name="gender">
+            <label>Others</label>
+
+            <br><br>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+
+            <legend>Course Details</legend>
+
+            <br>
+
+            <label>Course:</label>
+
+            <input type="checkbox" name="course">
+            <label>BCA</label>
+
+            <input type="checkbox" name="course">
+            <label>MCA</label>
+
+            <input type="checkbox" name="course">
+            <label>BTech</label>
+
+            <br><br>
+
+            <label>Skills:</label>
+
+            <input type="checkbox" name="skills">
+            <label>HTML</label>
+
+            <input type="checkbox" name="skills">
+            <label>CSS</label>
+
+            <input type="checkbox" name="skills">
+            <label>JS</label>
+
+            <br><br>
+
+            
+
+            <label>Address:</label>
+            <br>
+
+            <textarea rows="4" cols="40"
+            placeholder="Enter your Address" required></textarea>
+
+            <br><br>
+
+        </fieldset>
+
+        <br>
+
+        <center>
+            <input type="submit" value="Register">
+            <input type="reset" value="Reset">
+        </center>
+
+    </form>
+
+</body>
+</html>
